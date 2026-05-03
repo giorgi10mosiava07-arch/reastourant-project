@@ -1,0 +1,48 @@
+/* General Styles */
+.main-container { font-family: 'Segoe UI', Tahoma, sans-serif; color: #333; }
+
+/* Navbar */
+.navbar {
+  display: flex; justify-content: space-between; padding: 20px 10%;
+  background: rgba(0,0,0,0.3); position: absolute; width: 80%; z-index: 100;
+}
+.logo .step { color: white; font-size: 2.5rem; font-weight: bold; }
+.logo .ordering { color: white; display: block; margin-left: 30px; margin-top: -10px; }
+.navbar a { color: white; text-decoration: none; margin-right: 20px; font-weight: bold; }
+
+/* Hero */
+.hero {
+  height: 450px;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://restaurant.stepprojects.ge/static/media/main-background.70936270.jpg');
+  background-size: cover; background-position: center;
+  display: flex; align-items: center; justify-content: center;
+}
+.hero h1 { color: white; font-size: 3rem; text-align: center; max-width: 800px; }
+
+/* Breadcrumb Bar */
+.breadcrumb-bar { background: #ff0000; color: white; padding: 10px 10%; font-weight: bold; }
+.breadcrumb-bar .active { color: #ffeb3b; }
+
+/* Filter & Grid Layout */
+.main-layout { display: flex; gap: 30px; margin-top: 30px; }
+.sidebar-filter { flex: 0 0 250px; }
+.filter-box { background: #f4f4f4; padding: 20px; border-radius: 5px; }
+.apply-btn { background: #e11d48; color: white; width: 100%; border: none; padding: 10px; cursor: pointer; margin-top: 10px; font-weight: bold; }
+
+/* Product Cards */
+.products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; flex-grow: 1; }
+.product-card { border: 1px solid #ddd; border-radius: 5px; overflow: hidden; background: white; }
+.img-container { background: #eee; text-align: center; }
+.img-container img { height: 200px; max-width: 100%; object-fit: contain; }
+.product-info { padding: 15px; }
+.add-to-cart-btn { border: 2px solid #333; background: white; padding: 5px 15px; font-weight: bold; cursor: pointer; }
+
+/* Cart Table */
+.cart-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+.cart-table th { background: #f2f2f2; padding: 15px; text-align: left; }
+.cart-table td { padding: 15px; border-bottom: 1px solid #eee; }
+.cart-img { width: 60px; height: 60px; object-fit: cover; margin: 0 15px; border-radius: 5px; }
+.product-cell { display: flex; align-items: center; }
+.qty-controls { display: flex; align-items: center; gap: 5px; }
+.qty-controls button { width: 25px; height: 25px; cursor: pointer; }
+.qty-controls input { width: 30px; text-align: center; }
